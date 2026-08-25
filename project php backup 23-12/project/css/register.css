@@ -1,0 +1,118 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#container{
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #476666;
+}
+#logoDiv{
+    background-color: black;
+    width: 400px;
+    height: 100px;
+    float: left;
+}
+#navDiv{
+    background-color: #D0EBFC;
+    float: left;
+    height: 100px;
+    width: 600px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#navGroup::after{
+    content: "";
+    clear: both;
+    display: table;
+  }
+
+
+#navDiv ul{
+    list-style: none;
+    margin-top: 34px;
+    margin-left: 30px;
+
+}
+#navDiv li{
+    display: inline;
+    margin-left: 28px;
+    font-size: 18pt;
+    
+    padding: 15px;
+    
+}
+#navDiv li:hover{
+    
+    color: #E52421;
+}
+
+
+#content{
+    background-color:#476666;
+    width: 1000px;
+    height: 700x;
+    margin: 0;
+    overflow: hidden;
+
+}
+
+#panel1{
+    
+    width: 980px;
+    background-color: black;
+    height: 80px;
+    margin: 0 auto;
+    margin-top: 12px;
+    overflow: hidden;
+    background-color: #D0EBFC;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 15px;
+}
+#panel2{
+    background-color: #D0EBFC;
+    width: 980px;
+    height: 600px;
+    margin: 0 auto;
+    
+    
+}
+#intro{
+    margin-top: 20px;
+    margin-left: 20px;
+   
+   
+}
+#intro h1{
+    font-size: 28pt;
+    margin-bottom: 20px;
+    background-color: black;
+    color: white;
+    display: block;
+    float: left;
+    width: 300px;
+}
+#navDiv a{
+    text-decoration: none;
+    color: black;
+}
+#panel2Wrapper{
+    width: 220px;
+    height: 500px;
+    
+    margin: 0 auto;
+
+}
+#panel2Wrapper input{
+    margin-top: 10px;
+    font-size: 20px;
+}
+label{
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.labelR{
+    margin-top: 50px;
+}
+#register{
+    width: 220px;
+}

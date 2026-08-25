@@ -1,0 +1,139 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+#container{
+    width: 1200px;
+    margin: 0 auto;
+    /* background-color: #476666; */
+}
+#logoDiv{
+    background-color: black;
+    width: 400px;
+    height: 100px;
+    float: left;
+}
+#navDiv{
+    background-color: #98C1D9;
+    float: left;
+    height: 100px;
+    width: 798px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+#navGroup::after{
+    content: "";
+    clear: both;
+    display: table;
+  }
+
+
+#navDiv ul{
+    list-style: none;
+    margin-top: 20px;
+    margin-left: 30px;
+   
+
+}
+#navDiv li{
+    
+    display: inline-block;
+    margin-left: 28px;
+    font-size: 18pt;
+   
+    
+    border: 2px solid #98C1D9;
+    border-radius: 10px;
+    width: 100px;
+    height: 25px;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    
+}
+#navDiv li:hover{
+    
+    color: #EE6C4D;
+    border: 2px solid #EE6C4D;
+}
+
+
+#content{
+    /* background-color:#476666; */
+    width: 1200px;
+    /* height: 600px; */
+    margin: 0;
+   
+
+}
+
+#panel1{
+    
+    /* width: 980px; */
+    
+    height: 80px;
+    margin: 0 auto;
+    margin-top: 10px;
+    overflow: hidden;
+    background-color: #E0FBFC;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+}
+#welcome{
+    display: block;
+    width: 150px;
+    float: left;
+}
+#adminpanel{
+    float: left;
+    margin-right: 25px;;
+}
+#panel2{
+     /* background-color: #E0FBFC; */
+    /* width: 980px; */
+    height: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+    
+}
+#intro{
+    margin-top: 20px;
+    margin-left: 20px;
+   
+   
+}
+#intro h1{
+    font-size: 28pt;
+    margin-bottom: 20px;
+    padding-bottom: 6px;
+    background-color: #EE6C4D;
+    color: white;
+    display: block;
+    float: left;
+    width: 300px;
+}
+#navDiv a{
+    text-decoration: none;
+    color: #293241;
+}
+#paybuttons{
+    width: 160px;
+    margin: 0 auto;
+
+}
+#paybuttons input{
+    width: 150px;
+    height: 100px;
+}
+#unpaid
+{
+    margin-top: 50px;
+   
+}
+.item{
+    float: left;
+    margin-right: 50px;;
+}
+form{
+    float: left;
+}

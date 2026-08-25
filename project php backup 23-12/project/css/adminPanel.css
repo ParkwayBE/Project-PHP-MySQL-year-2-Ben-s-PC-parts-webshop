@@ -1,0 +1,167 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#container{
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #476666;
+}
+#logoDiv{
+    background-color: black;
+    width: 400px;
+    height: 100px;
+    float: left;
+}
+#navDiv{
+    background-color: #D0EBFC;
+    float: left;
+    height: 100px;
+    width: 600px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#navGroup::after{
+    content: "";
+    clear: both;
+    display: table;
+  }
+
+
+#navDiv ul{
+    list-style: none;
+    margin-top: 34px;
+    margin-left: 30px;
+
+}
+#navDiv li{
+    display: inline;
+    margin-left: 28px;
+    font-size: 18pt;
+    
+    padding: 15px;
+    
+}
+#navDiv li:hover{
+    
+    color: #E52421;
+}
+
+
+#content{
+    background-color:#476666;
+    width: 1000px;
+    min-height: 700px;
+    margin: 0;
+   
+
+}
+
+#panel1{
+    
+    width: 980px;
+    background-color: black;
+    height: 80px;
+    margin: 0 auto;
+    margin-top: 12px;
+    overflow: hidden;
+    background-color: #D0EBFC;
+    
+    margin-bottom: 15px;
+}
+#panel2{
+    width: 980px;
+    background-color: black;
+    height: 80px;
+    margin: 0 auto;
+    margin-top: 12px;
+    overflow: hidden;
+    background-color: #D0EBFC;
+    
+    margin-bottom: 15px;
+    
+    
+}
+#panel3{
+    width: 980px;
+    background-color: black;
+    min-height: 700px;
+    margin: 0 auto;
+    margin-top: 12px;
+    overflow: hidden;
+    background-color: #D0EBFC;
+
+    
+    
+}
+#intro{
+    margin-top: 20px;
+    margin-left: 20px;
+   
+   
+}
+#intro h1{
+    font-size: 28pt;
+    margin-bottom: 20px;
+    background-color: black;
+    color: white;
+    display: block;
+    float: left;
+    width: 300px;
+}
+#navDiv a{
+    text-decoration: none;
+    color: black;
+}
+#loginArea{
+    display: block;
+    float: right;
+    width: 300px;
+    margin-top: 8px;
+}
+#formLogin{
+    width: 300px;
+}
+#welcome, #adminpanel{
+    display: inline;
+    margin-left: 10px;
+}
+a{
+    text-decoration: none;
+}
+#intro2 h1, #intro3 h1{
+    font-size: 18pt;
+    margin-bottom: 20px;
+    background-color: black;
+    color: white;
+    display: block;
+    width: 300px;
+}
+
+#intro2{
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 20px;
+}
+#intro3{
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 20px;
+}
+#intro2 p{
+    clear: both;
+    position: relative;
+    top: -30px;
+}
+#functionLeft{
+    float: left;
+    width: 500px;
+}
+#functionRight{
+    float: right;
+    width: 232px;
+    margin-top: 10px;
+
+}
+#results{
+    margin-top: 40px;
+    margin-left: 20px;
+}
